@@ -24,7 +24,7 @@
    Antwoord: Met `npm start` en `ctrl c`.
 
 5. **Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen:**  
-   Score: 🟡 (2)
+   Score: 🟢 (3)
    Antwoord: Door wijzigingen die ik aanbreng in mijn Node server.
 
 6. **Ik heb een strategie voor debuggen in Node.js:**  
@@ -51,11 +51,11 @@
     Antwoord: Door statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript.
 
 12. **Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken:**  
-    Score: 🟡 (1)
+    Score: 🟡 (2)
     Antwoord: -
 
 13. **Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina:**  
-    Score: 🔴 (1)
+    Score:🟡 (2)
     Antwoord: -
 
 14. **Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file:**  
