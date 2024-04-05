@@ -33,8 +33,7 @@
 
 7. **Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen:**  
    Score: 🔴 (1)
-   Antwoord: -
-
+   Antwoord: - express.js kun je serverside websites bouwen met behulp van apis's
 8. **Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken:**  
    Score: 🟢 (3)
    Antwoord: Een route is een verwijzing naar je pagina. Nog hulp nodig van anderen om zelf een route te maken. app.get
@@ -52,7 +51,7 @@
     Antwoord: Door statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript.
 
 12. **Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken:**  
-    Score: 🔴 (1)
+    Score: 🟡 (1)
     Antwoord: -
 
 13. **Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina:**  
