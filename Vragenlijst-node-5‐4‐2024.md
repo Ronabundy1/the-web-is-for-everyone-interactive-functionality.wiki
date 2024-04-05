@@ -95,7 +95,7 @@
     Antwoord: -
 
 23. **Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina:**  
-    Score: 🔴 (1)
+    Score: 🟡 (2)
     Antwoord: -
 
 24. **Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina:**  
